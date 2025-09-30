@@ -1,0 +1,107 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+button {
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  margin: 0.3rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  border-color: #000;
+}
+
+.offline-box {
+  background: #fafafa;
+  border: 1px solid #eee;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-top: 2rem;
+  width: 100%;
+  max-width: 320px;
+}
+
+.offline-box input {
+  width: 70%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.offline-box button {
+  border: 1px solid #ccc;
+  background: none;
+  margin-left: 0.5rem;
+}
+
+.offline-box ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.offline-box li {
+  padding: 0.6rem;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+}
+
+video {
+  margin-top: 1.5rem;
+  width: 260px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+/* Splash minimalista */
+.splash-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7f7f7;
+}
+
+.splash-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+.splash-message {
+  font-size: 1.1rem;
+  color: #666;
+  opacity: 0.8;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.98);}
+  to { opacity: 1; transform: scale(1);}
+}
